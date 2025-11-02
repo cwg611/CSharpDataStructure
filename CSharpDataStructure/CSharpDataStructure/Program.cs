@@ -5,6 +5,7 @@ using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Buffers;
 
 namespace CSharpDataStructure
 {
@@ -13,8 +14,8 @@ namespace CSharpDataStructure
         static void Main(string[] args)
         {
 
-            ArrayTest();
-
+            //ArrayTest();
+            ListAndArray();
             //LinkTest();
 
             //int N = 10000000;
@@ -55,10 +56,11 @@ namespace CSharpDataStructure
         //装箱拆箱测试
         static void ListAndArray()
         {
-            int n = 10000000;
+            int n = 1000000;
 
             Stopwatch t1 = new Stopwatch();
             Stopwatch t2 = new Stopwatch();
+            Stopwatch t3 = new Stopwatch();
 
             t1.Start();
             List<int> l = new List<int>();
@@ -78,11 +80,43 @@ namespace CSharpDataStructure
             }
             t2.Stop();
             Console.WriteLine("Array time:" + t2.ElapsedMilliseconds + "ms");
+            
+            t3.Start();
+            List<String> sList = new List<string>();//10000000
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < n; i++)
+            {
+                sb.Append(i);
+                sList.Add(sb.ToString());
+                //int x = (int)a[i];
+            }
+            t3.Stop();
+            Console.WriteLine("List time:" + t3.ElapsedMilliseconds + "ms");
             Console.Read();
+            
+            
+            
+            char[] buffer = ArrayPool<char>.Shared.Rent(1024 * 1024); // 租用1MB的缓冲区
+            try
+            {
+                // 使用这个buffer来构建你的字符串数据，例如通过字符操作填充它
+                // ... 你的逻辑 ...
+
+                // 当你需要最终的字符串时，再使用这个buffer创建
+                string finalString = new string(buffer, 0, actualLengthUsed);
+            }
+            finally
+            {
+                // 使用完毕后，将缓冲区归还给池
+                ArrayPool<char>.Shared.Return(buffer);
+            }
             /*
              * 泛型数组两个优势
              * 对于存储值类型数据性能更优
              * 代码更清晰保证类型安全
+             */
+            /**
+             * t3的时间最长，大量动态生成字符串时候耗时比装箱还要长，分配内存保存字符串数据的过程耗时
              */
         }
 

@@ -1,18 +1,28 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\",
+  "WorkspaceRootPath": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|e:\\workspace\\vsprojects\\csharp-data-structure\\csharpdatastructure\\csharpdatastructure\\testsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\csharpdatastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|solutionrelative:csharpdatastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\csharpdatastructure\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|solutionrelative:csharpdatastructure\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CSharpDataStructure||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\csharpdatastructure\\testsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|solutionrelative:csharpdatastructure\\testsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|e:\\workspace\\vsprojects\\csharp-data-structure\\csharpdatastructure\\csharpdatastructure\\array1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\csharpdatastructure\\array1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|solutionrelative:csharpdatastructure\\array1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|e:\\workspace\\vsprojects\\csharp-data-structure\\csharpdatastructure\\csharpdatastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|solutionrelative:csharpdatastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{12ECA78F-8C35-4838-825F-33180FE85F37}|CSharpDataStructure\\CSharpDataStructure.csproj|e:\\workspace\\mygitprojects\\csharpdatastructure\\csharpdatastructure\\csharpdatastructure\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +32,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,36 +41,61 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "CSharpDataStructure",
+              "DocumentMoniker": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure.csproj",
+              "RelativeDocumentMoniker": "CSharpDataStructure\\CSharpDataStructure.csproj",
+              "ToolTip": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure.csproj",
+              "RelativeToolTip": "CSharpDataStructure\\CSharpDataStructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-02T13:57:26.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\App.config",
+              "RelativeDocumentMoniker": "CSharpDataStructure\\App.config",
+              "ToolTip": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\App.config",
+              "RelativeToolTip": "CSharpDataStructure\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-02T13:57:20.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\Program.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\Program.cs",
               "RelativeDocumentMoniker": "CSharpDataStructure\\Program.cs",
-              "ToolTip": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\Program.cs",
+              "ToolTip": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\Program.cs",
               "RelativeToolTip": "CSharpDataStructure\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAA2wCoAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAwwGQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-02T02:47:54.784Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "TestSearch.cs",
-              "DocumentMoniker": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\TestSearch.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\TestSearch.cs",
               "RelativeDocumentMoniker": "CSharpDataStructure\\TestSearch.cs",
-              "ToolTip": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\TestSearch.cs",
+              "ToolTip": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\TestSearch.cs",
               "RelativeToolTip": "CSharpDataStructure\\TestSearch.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-02T02:47:18.04Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Array1.cs",
-              "DocumentMoniker": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\Array1.cs",
+              "DocumentMoniker": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\Array1.cs",
               "RelativeDocumentMoniker": "CSharpDataStructure\\Array1.cs",
-              "ToolTip": "E:\\WorkSpace\\VSProjects\\csharp-data-structure\\CSharpDataStructure\\CSharpDataStructure\\Array1.cs",
+              "ToolTip": "E:\\WorkSpace\\MyGitProjects\\CSharpDataStructure\\CSharpDataStructure\\CSharpDataStructure\\Array1.cs",
               "RelativeToolTip": "CSharpDataStructure\\Array1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
